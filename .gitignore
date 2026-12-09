@@ -1,0 +1,5 @@
+/target
+**/*.rs.bk
+bench/results.csv
+examples/data/*.edges
+!examples/data/fig1_example.edges

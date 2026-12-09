@@ -1,0 +1,18 @@
+[package]
+name = "mpa-basket"
+version = "0.1.0"
+edition = "2021"
+authors = ["H.C.W. Price", "T.S. Evans"]
+description = "Generalised criticality and basket extraction for directed acyclic graphs (main path analysis)"
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+clap = { version = "4.0", features = ["derive"] }
+num-bigint = "0.4"
+num-traits = "0.2"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
